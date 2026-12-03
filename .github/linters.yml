@@ -1,1 +1,5 @@
-
+steps:
+  - uses: supabase/setup-cli@v3
+    with:
+      version: ^2
+      
